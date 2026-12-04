@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andbòtic Challenge 2027 · e-mocions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navegació superior adaptada a iframe -->
+  <header class="topbar" role="banner">
+    <div class="container topbar-inner">
+      <button class="brand" type="button" data-tab-target="inici" aria-label="Torna a l'inici">
+        <span class="brand-dots" aria-hidden="true">
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+          <span class="dot dot-blue"></span>
+          <span class="dot dot-red"></span>
+        </span>
+        <span class="brand-text">
+          <strong>Andbòtic 2027</strong>
+          <small>e-mocions</small>
+        </span>
+      </button>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Seccions de la competició">
+        <button class="nav-tab is-active" role="tab" aria-selected="true" aria-controls="panel-inici" id="tab-inici" data-tab-target="inici">
+          Inici
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" aria-controls="panel-normativa" id="tab-normativa" data-tab-target="normativa">
+          Normativa
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" aria-controls="panel-taulell" id="tab-taulell" data-tab-target="taulell">
+          Taulell i Objectes
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" aria-controls="panel-missions" id="tab-missions" data-tab-target="missions">
+          Missions
+        </button>
+        <button class="nav-tab nav-tab-cta" role="tab" aria-selected="false" aria-controls="panel-calculadora" id="tab-calculadora" data-tab-target="calculadora">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16.01" y2="15"/><line x1="8" y1="19" x2="12" y2="19"/><line x1="16" y1="19" x2="16.01" y2="19"/></svg>
+          Calculadora
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- ==================== 1. INICI (HERO) ==================== -->
+    <section id="panel-inici" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-inici">
+      <div class="hero">
+        <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <span class="badge-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              4a Edició · Competició Nacional del Principat d'Andorra
+            </span>
+            <h1>
+              Andbòtic Challenge 2027
+              <span class="hero-subtitle">«e-mocions: un recorregut per descobrir, programar i sentir»</span>
+            </h1>
+            <p class="hero-lead">
+              L'ANDBÒTIC Challenge del Principat d'Andorra convida a explorar el nostre món interior a través d'un viatge per les emocions, descobrint i entenent tot allò que sentim en el nostre dia a dia. L'Spike Prime haurà de superar diversos reptes relacionats amb la gestió dels nostres sentiments.
+            </p>
+
+            <div class="hero-meta">
+              <div class="meta-chip">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <span><strong>24 d'abril de 2027</strong></span>
+              </div>
+              <div class="meta-chip">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9h.01"/><path d="M9 13h.01"/><path d="M9 17h.01"/></svg>
+                <span>Ministeri de Relacions Institucionals, Educació i Universitats · Àrea de Desenvolupament Tecnològic Educatiu</span>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <button class="btn btn-primary" type="button" data-tab-target="missions">Explorar les missions</button>
+              <button class="btn btn-secondary" type="button" data-tab-target="calculadora">Calculadora de puntuació</button>
+              <button class="btn btn-ghost" type="button" data-tab-target="normativa">Llegir la normativa</button>
+            </div>
+          </div>
+
+          <div class="hero-countdown-card" aria-label="Comptador enrere fins al 24 d'abril de 2027">
+            <div class="countdown-header">
+              <span class="countdown-label">Compte enrere oficial</span>
+              <span class="countdown-date">24 · 04 · 2027</span>
+            </div>
+            <div class="countdown-grid" id="countdown-grid">
+              <div class="countdown-box">
+                <span class="countdown-num" id="cd-days">--</span>
+                <span class="countdown-unit">Dies</span>
+              </div>
+              <div class="countdown-box">
+                <span class="countdown-num" id="cd-hours">--</span>
+                <span class="countdown-unit">Hores</span>
+              </div>
+              <div class="countdown-box">
+                <span class="countdown-num" id="cd-minutes">--</span>
+                <span class="countdown-unit">Minuts</span>
+              </div>
+              <div class="countdown-box">
+                <span class="countdown-num" id="cd-seconds">--</span>
+                <span class="countdown-unit">Segons</span>
+              </div>
+            </div>
+            <p class="countdown-status" id="cd-status">Fins a l'inici de l'Andbòtic Challenge 2027</p>
+            <div class="countdown-preview">
+              <img src="assets/taulell.png" alt="Taulell oficial Andbòtic Challenge 2027 e-mocions" class="zoomable-img" data-caption="Taulell oficial del repte e-mocions (2362 × 1143 mm)" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Resum ràpid en xifres -->
+      <div class="container section-block">
+        <div class="stats-grid">
+          <article class="stat-card accent-purple">
+            <span class="stat-value">3–4</span>
+            <span class="stat-label">Alumnes per equip</span>
+            <p class="stat-desc">4t, 5è, 6è, CM1 o CM2 · 1 entrenador i 1 equip per centre</p>
+          </article>
+          <article class="stat-card accent-yellow">
+            <span class="stat-value">3 × 2'</span>
+            <span class="stat-label">Rondes de competició</span>
+            <p class="stat-desc">3 oportunitats de 2 minuts; compta la millor puntuació</p>
+          </article>
+          <article class="stat-card accent-blue">
+            <span class="stat-value">4</span>
+            <span class="stat-label">Programes màxim</span>
+            <p class="stat-desc">LEGO Spike Prime · Memòries 0, 1, 2 i 3 · 250 mm màx.</p>
+          </article>
+          <article class="stat-card accent-green">
+            <span class="stat-value">130 pts</span>
+            <span class="stat-label">Puntuació màxima</span>
+            <p class="stat-desc">8 missions (A–H) en 6 zones del viatge emocional</p>
+          </article>
+        </div>
+
+        <div class="section-heading">
+          <h2>Explora el repte e-mocions</h2>
+          <p>Accedeix ràpidament a tota la informació oficial de la competició.</p>
+        </div>
+
+        <div class="quick-cards">
+          <button type="button" class="quick-card" data-tab-target="normativa">
+            <div class="quick-icon bg-purple">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>Normativa</h3>
+            <p>Equips, Codi Ètic, requisits del robot Spike Prime, documentació prèvia i dinàmica de rondes.</p>
+            <span class="quick-link">Veure normativa →</span>
+          </button>
+
+          <button type="button" class="quick-card" data-tab-target="taulell">
+            <div class="quick-icon bg-blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+            </div>
+            <h3>Taulell i Objectes</h3>
+            <p>Lona de 2362 × 1143 mm, bases de sortida i els 4 objectes construïts amb peces LEGO.</p>
+            <span class="quick-link">Veure taulell →</span>
+          </button>
+
+          <button type="button" class="quick-card" data-tab-target="missions">
+            <div class="quick-icon bg-yellow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3>Missions A–H</h3>
+            <p>Les 6 zones del viatge emocional, taules de puntuació, penalitzacions i criteris d'arbitratge.</p>
+            <span class="quick-link">Veure missions →</span>
+          </button>
+
+          <button type="button" class="quick-card" data-tab-target="calculadora">
+            <div class="quick-icon bg-green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+            </div>
+            <h3>Calculadora de Puntuació</h3>
+            <p>Simula una ronda en directe amb multiplicador de benestar, penalitzacions i cronòmetre de 2 min.</p>
+            <span class="quick-link">Obrir calculadora →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. NORMATIVA ==================== -->
+    <section id="panel-normativa" class="tab-panel" role="tabpanel" aria-labelledby="tab-normativa" hidden>
+      <div class="container section-block">
+        <div class="section-heading">
+          <span class="section-kicker">1. Competició · Normativa Oficial</span>
+          <h2>Normativa de l'Andbòtic Challenge 2027</h2>
+          <p>Tot el que han de conèixer els equips, entrenadors i centres educatius abans i durant el torneig.</p>
+        </div>
+
+        <div class="accordion-controls">
+          <button type="button" class="btn-chip" id="expand-all-btn">Desplegar tot</button>
+          <button type="button" class="btn-chip" id="collapse-all-btn">Plegar tot</button>
+        </div>
+
+        <div class="accordion-list">
+          <!-- Acordió 1: Equips i Joc Net -->
+          <article class="accordion-item is-open">
+            <button class="accordion-trigger" type="button" aria-expanded="true">
+              <span class="acc-title">
+                <span class="acc-badge bg-purple">1</span>
+                <span>Equips, responsabilitats i joc net</span>
+              </span>
+              <span class="acc-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-body">
+              <div class="two-col-grid">
+                <div class="info-box">
+                  <h3>Definició de l'equip</h3>
+                  <ul class="clean-list">
+                    <li>Els equips han d'estar formats per <strong>3 o 4 participants</strong>.</li>
+                    <li>Cada equip serà guiat exclusivament per <strong>un únic entrenador</strong>.</li>
+                    <li>Cada centre educatiu podrà inscriure <strong>un únic equip</strong>.</li>
+                    <li>Els participants poden ser alumnes de <strong>4t, 5è, 6è, CM1 o CM2</strong>.</li>
+                  </ul>
+                </div>
+
+                <div class="info-box">
+                  <h3>Codi Ètic i treball de l'equip</h3>
+                  <ul class="clean-list">
+                    <li>Els equips han de <strong>jugar net</strong> i mostrar-se respectuosos amb la resta d'equips, entrenadors, àrbitres i organitzadors.</li>
+                    <li>Tots els membres de l'equip i l'entrenador han d'acceptar i <strong>signar el Codi Ètic</strong> de l'Andbòtic Challenge.</li>
+                    <li>Tant la <strong>programació del robot</strong> com la <strong>construcció dels accessoris</strong> únicament poden ser realitzades pels membres de l'equip (tant a entrenaments com el dia de la competició). L'entrenador acompanya i guia.</li>
+                    <li>No està permesa la comunicació amb persones fora de l'àrea de competició (si fos necessària, sota supervisió d'un àrbitre).</li>
+                    <li>No es poden dur ni fer servir <strong>telèfons mòbils</strong> ni dispositius de comunicació a l'àrea de competició.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="callout callout-red">
+                <strong>Sospita de programació induïda:</strong> Els àrbitres podran entrevistar tot l'equip o membres individuals sobre la programació o la construcció dels accessoris. Amb la informació obtinguda, podran decidir una o més conseqüències:
+                <ul>
+                  <li>No permetre a l'equip participar en una de les rondes o a tota la competició.</li>
+                  <li>Permetre la participació, però sense puntuació.</li>
+                  <li>Assignar el 50% de la puntuació obtinguda.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Acordió 2: El Robot -->
+          <article class="accordion-item is-open">
+            <button class="accordion-trigger" type="button" aria-expanded="true">
+              <span class="acc-title">
+                <span class="acc-badge bg-blue">2</span>
+                <span>El robot (LEGO Education Spike Prime)</span>
+              </span>
+              <span class="acc-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-body">
+              <div class="specs-strip">
+                <div class="spec-pill">
+                  <small>Robot oficial</small>
+                  <strong>LEGO Spike Prime</strong>
+                </div>
+                <div class="spec-pill">
+                  <small>Mides màximes inicials</small>
+                  <strong>250 × 250 × 250 mm</strong>
+                </div>
+                <div class="spec-pill">
+                  <small>Programes màxims</small>
+                  <strong>4 (Memòries 0, 1, 2 i 3)</strong>
+                </div>
+                <div class="spec-pill">
+                  <small>Teleoperació</small>
+                  <strong>Prohibida</strong>
+                </div>
+              </div>
+
+              <div class="two-col-grid">
+                <div class="info-box">
+                  <h3>Construcció i programació</h3>
+                  <ul class="clean-list">
+                    <li>Cada equip només pot competir amb <strong>1 robot</strong>.</li>
+                    <li>Tota l'electrònica (<strong>cervell, motors i sensors</strong>) ha de ser oficial <strong>LEGO Education Spike Prime</strong>.</li>
+                    <li>El robot base es pot ampliar amb <strong>peces de LEGO o altres materials no tallants</strong> que no malmetin la lona ni els elements del joc.</li>
+                    <li>Ha de cabre completament dins la <strong>caixa de verificació oficial (250 × 250 × 250 mm, estàndard WRO)</strong> abans de començar. Un cop iniciada la partida, es pot desplegar o expandir si el disseny ho requereix.</li>
+                    <li>S'ha de programar amb l'<strong>entorn oficial de Spike</strong> i les missions s'executen mitjançant programes prèviament carregats a la unitat (memòries <strong>0, 1, 2 i 3</strong>).</li>
+                  </ul>
+                </div>
+
+                <div class="info-box">
+                  <h3>Manipulació a la base</h3>
+                  <ul class="clean-list">
+                    <li>Quan el robot estigui <strong>tocant una de les bases de sortida</strong>, l'equip el pot manipular lliurement per canviar o modificar accessoris, recol·locar objectes del taulell o passar-lo d'una base a l'altra.</li>
+                    <li>Abans de l'inici de la partida, els membres de l'equip s'han de <strong>repartir entre les dues bases de sortida</strong>.</li>
+                    <li>Cada participant ha de <strong>mantenir la seva posició a la mateixa zona de la lona</strong> durant els 2 minuts de joc; per moure el robot d'una base a l'altra, els integrants d'una banda l'han de lliurar als companys de la banda oposada.</li>
+                    <li>Abans de començar la competició, cal lliurar la <strong>fitxa tècnica</strong> i el <strong>dossier de l'equip</strong>.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Acordió 3: Documentació prèvia -->
+          <article class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span class="acc-title">
+                <span class="acc-badge bg-yellow">3</span>
+                <span>Documentació prèvia obligatòria</span>
+              </span>
+              <span class="acc-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-body">
+              <p class="section-intro">Abans de començar el torneig, cada equip haurà de presentar una petita carpeta o dossier amb dos elements essencials:</p>
+              <div class="two-col-grid">
+                <div class="info-box accent-top-blue">
+                  <h3>1. La Fitxa Tècnica del Robot</h3>
+                  <ul class="clean-list">
+                    <li>Una imatge o <strong>fotografia real</strong> del robot construït.</li>
+                    <li>Les <strong>mides exactes</strong> (verificant que compleix amb el límit de 250 × 250 × 250 mm).</li>
+                    <li>El <strong>pes total</strong> del robot.</li>
+                    <li><strong>Llista dels sensors i components principals</strong> utilitzats (sensor de color, distància, etc.).</li>
+                  </ul>
+                </div>
+
+                <div class="info-box accent-top-purple">
+                  <h3>2. El Dossier de l'Equip</h3>
+                  <ul class="clean-list">
+                    <li><strong>Fotografia de l'equip</strong>.</li>
+                    <li>El <strong>nom de l'equip</strong>, una breu descripció i un <strong>avatar</strong> que els identifiqui.</li>
+                    <li>El <strong>llistat dels membres</strong> que formen part del grup.</li>
+                    <li>La definició clara de la <strong>funció o rol de cadascú</strong> dins l'equip (ex.: programador/a principal, dissenyador/a mecànic/a, gestor/a de l'estratègia o portaveu).</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Acordió 4: Dinàmica de la competició -->
+          <article class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span class="acc-title">
+                <span class="acc-badge bg-green">4</span>
+                <span>Dinàmica de la competició</span>
+              </span>
+              <span class="acc-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-body">
+              <div class="cards-grid-2">
+                <div class="mini-card">
+                  <h4>Rondes i oportunitats</h4>
+                  <p>La competició consta de <strong>3 rondes</strong> de màxim 2 minuts. Cada equip té 3 oportunitats i per a la classificació final comptarà únicament la <strong>puntuació màxima assolida</strong>.</p>
+                </div>
+                <div class="mini-card">
+                  <h4>Ordre de participació</h4>
+                  <p>L'ordre de sortida serà <strong>aleatori a la 1a ronda</strong>; per a la 2a i la 3a ronda es mantindrà exactament el mateix ordre establert inicialment.</p>
+                </div>
+                <div class="mini-card">
+                  <h4>Arbitratge i validació</h4>
+                  <p>Cada taula disposa d'un àrbitre/a que indica l'inici, cronometra i comptabilitza la puntuació. Un cop validada conjuntament amb l'equip, no es podrà modificar. En cas de dubte, preval la decisió arbitral.</p>
+                </div>
+                <div class="mini-card">
+                  <h4>Marges de millora entre rondes</h4>
+                  <p>Entre ronda i ronda, els equips tindran espai i temps per revisar el seu pas per taula, modificar o adaptar la programació i ajustar el robot.</p>
+                </div>
+                <div class="mini-card">
+                  <h4>Prova sorpresa</h4>
+                  <p><strong>Després d'esmorzar</strong> es donarà a conèixer la prova sorpresa. Els equips disposaran d'un temps de preparació per adaptar tant la programació com el disseny del robot.</p>
+                </div>
+                <div class="mini-card">
+                  <h4>Sorteig de posició dels objectes</h4>
+                  <p>Abans de cada ronda, un cop els iPads, l'ordinador i els robots siguin a la <strong>zona de quarantena</strong>, es sortejarà la posició exacta de <strong>l'obstacle de la por</strong> i del <strong>cub de l'emoció</strong>.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. TAULELL I OBJECTES ==================== -->
+    <section id="panel-taulell" class="tab-panel" role="tabpanel" aria-labelledby="tab-taulell" hidden>
+      <div class="container section-block">
+        <div class="section-heading">
+          <span class="section-kicker">Escenari del repte</span>
+          <h2>Taulell de joc i Objectes LEGO</h2>
+          <p>Un espai tàctic inspirat en el nostre univers intern on es desenvolupen totes les missions del robot.</p>
+        </div>
+
+        <!-- Taulell principal -->
+        <div class="board-showcase">
+          <div class="board-image-wrap">
+            <img src="assets/taulell.png" alt="Lona del taulell de joc Andbòtic Challenge 2027" class="zoomable-img" data-caption="Taulell oficial Andbòtic Challenge 2027 · 2362 × 1143 mm" />
+            <span class="zoom-hint">Fes clic per ampliar la imatge</span>
+          </div>
+
+          <div class="board-details">
+            <div class="info-box">
+              <h3>Especificacions de la lona</h3>
+              <ul class="clean-list">
+                <li><strong>Material i mides:</strong> Lona de material plàstic de <strong>2362 × 1143 mm</strong>, compatible amb les taules estàndard de competicions com la FLL o la WRO.</li>
+                <li><strong>Parets delimitadores:</strong> L'ús de la taula permet utilitzar les parets com a recurs i evitar que el robot caigui. Si el centre no disposa de taula, cap element del robot pot traspassar el límit de la lona (es pot simular la paret amb un llistó o element rígid durant les pràctiques).</li>
+                <li><strong>Objectes oficials:</strong> Tots els elements i objectes del joc estan construïts amb <strong>peces de LEGO</strong>.</li>
+              </ul>
+            </div>
+
+            <div class="info-box accent-top-green">
+              <h3>Bases de sortida: inici, retorns i manipulació</h3>
+              <ul class="clean-list">
+                <li><strong>Inici:</strong> El robot surt d'una de les dues bases de sortida i hi ha d'estar <strong>completament dins</strong> (la seva projecció física ha de quedar per damunt o dins de la línia negra que la delimita).</li>
+                <li><strong>Retorns tàctics:</strong> El robot pot tornar a les bases sempre que vulgui l'equip. Només quan toqui la base es pot tocar, ressituar, carregar o canviar accessoris.</li>
+                <li><strong>Canvi de base:</strong> Quan el robot o qualsevol objecte toqui una base de sortida, l'equip pot agafar-lo i passar-lo físicament a l'altra base per continuar la partida.</li>
+                <li><strong>Fora de base:</strong> Qualsevol manipulació directa fora de les bases suposa una penalització.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Objectes del repte -->
+        <div class="section-heading mt-lg">
+          <span class="section-kicker">Elements construïts amb LEGO</span>
+          <h2>Els 4 objectes del repte</h2>
+          <p>Fes clic a qualsevol fotografia per veure'n els detalls de construcció.</p>
+        </div>
+
+        <div class="objects-grid">
+          <!-- Objecte 1 -->
+          <article class="object-card accent-top-purple">
+            <div class="object-media-dual">
+              <img src="assets/objecte-cubs-emocions.png" alt="4 cubs de les emocions de colors verd, vermell, blau i groc" class="zoomable-img" data-caption="4 cubs de les emocions: verd (fàstic), vermell (ràbia), blau (tristesa), groc (alegria)" />
+              <img src="assets/objecte-cub-pilota.png" alt="Cub de l'emoció amb una pilota de ping pong blanca a sobre" class="zoomable-img object-thumb" data-caption="Detall del cub equipat amb la pilota de ping-pong blanca" />
+            </div>
+            <div class="object-body">
+              <span class="tag tag-purple">Missió C · El laberint del sentir</span>
+              <h3>4 cubs de les emocions</h3>
+              <p>4 cubs construïts amb LEGO i equipats amb una <strong>pilota de ping-pong blanca</strong> que representen les diferents emocions a classificar:</p>
+              <div class="emotion-chips">
+                <span class="chip chip-yellow">Groc: Alegria</span>
+                <span class="chip chip-green">Verd: Fàstic</span>
+                <span class="chip chip-blue">Blau: Tristesa</span>
+                <span class="chip chip-red">Vermell: Ràbia</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Objecte 2 -->
+          <article class="object-card accent-top-red">
+            <div class="object-media-dual">
+              <img src="assets/objecte-torre-detall.png" alt="Detall dels cubs vermells de la Torre de la Fúria" class="zoomable-img" data-caption="Detall dels cubs vermells de la Torre de la Fúria" />
+              <img src="assets/objecte-torre-furia.png" alt="Torre de la Fúria muntada amb 6 cubs vermells" class="zoomable-img object-thumb" data-caption="Torre de la Fúria completa (6 cubs vermells apilats)" />
+            </div>
+            <div class="object-body">
+              <span class="tag tag-red">Missions D i E · El volcà de la intensitat</span>
+              <h3>La torre de la Fúria</h3>
+              <p>Una torre lleugera construïda amb <strong>6 cubs vermells</strong> de LEGO situada a la zona del volcà.</p>
+              <p class="object-note">S'ha de construir exactament com mostra la imatge i col·locar <strong>completament dins del quadrat blau clar i tocant el cor</strong>.</p>
+            </div>
+          </article>
+
+          <!-- Objecte 3 -->
+          <article class="object-card accent-top-yellow">
+            <div class="object-media-single">
+              <img src="assets/objecte-cubs-benestar.png" alt="Cubs grocs de Benestar construïts amb LEGO" class="zoomable-img" data-caption="5 cubs grocs de Benestar (Família, Amics, Passions, Diversió i Relaxació)" />
+            </div>
+            <div class="object-body">
+              <span class="tag tag-yellow">Missió F · El refugi de la calma</span>
+              <h3>5 cubs grocs de Benestar</h3>
+              <p>5 cubs de color groc situats a cadascuna de les zones de benestar del taulell: <strong>Família, Amics, Passions, Diversió i Relaxació</strong>.</p>
+              <p class="object-note">Actuen com a multiplicador (×1 a ×5) quan es porten completament dins la zona central del volcà.</p>
+            </div>
+          </article>
+
+          <!-- Objecte 4 -->
+          <article class="object-card accent-top-blue">
+            <div class="object-media-single">
+              <img src="assets/objecte-obstacle-por.png" alt="Obstacle de la Por, mur blanc de peces LEGO" class="zoomable-img" data-caption="Obstacle de la Por: mur blanc ubicat a la zona del pas del perill" />
+            </div>
+            <div class="object-body">
+              <span class="tag tag-blue">Missió G · El pas del perill</span>
+              <h3>L'obstacle de la Por</h3>
+              <p>Un <strong>mur blanc</strong> construït amb peces LEGO que representa una por i se situa a la pista rectilínia del pas del perill.</p>
+              <p class="object-note">La seva posició exacta se sorteja abans de cada ronda un cop els dispositius són a la zona de quarantena.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. MISSIONS I PUNTUACIÓ ==================== -->
+    <section id="panel-missions" class="tab-panel" role="tabpanel" aria-labelledby="tab-missions" hidden>
+      <div class="container section-block">
+        <div class="section-heading">
+          <span class="section-kicker">Els reptes del viatge emocional</span>
+          <h2>Missions (A–H) i Criteris de Puntuació</h2>
+          <p>Les missions es poden resoldre en l'ordre que cada equip consideri més convenient dins del temps màxim de 2 minuts.</p>
+        </div>
+
+        <div class="calc-banner">
+          <div>
+            <strong>Vols provar la puntuació de la teva estratègia?</strong>
+            <span>Utilitza la calculadora interactiva per marcar cada missió, el multiplicador de benestar i les penalitzacions en directe.</span>
+          </div>
+          <button type="button" class="btn btn-primary" data-tab-target="calculadora">Obrir la Calculadora →</button>
+        </div>
+
+        <div class="missions-grid">
+          <!-- Zona 1: L'illa de l'alegria -->
+          <article class="mission-card theme-yellow">
+            <div class="mission-header">
+              <div class="mission-codes">
+                <span class="code-badge">Missió A</span>
+                <span class="code-badge">Missió B</span>
+              </div>
+              <span class="mission-max">Màx. 35 pts</span>
+            </div>
+            <div class="mission-media">
+              <img src="assets/missio-alegria.png" alt="Zona 1: L'illa de l'alegria" class="zoomable-img" data-caption="1. L'illa de l'alegria: camí de la felicitat i ball de celebració" />
+            </div>
+            <div class="mission-content">
+              <h3>1. L'illa de l'alegria: celebra els teus assoliments</h3>
+              <p class="mission-value">Reconèixer, valorar i celebrar els petits i grans èxits personals.</p>
+              <ul class="mission-tasks">
+                <li><strong>Missió A:</strong> Seguir la línia negra (el camí de la felicitat) creuant d'una marca perpendicular fins que almenys una part del robot traspassi la marca perpendicular següent.</li>
+                <li><strong>Missió B:</strong> Executar un ball de celebració fent <strong>2 voltes de 360° en els dos sentits</strong>, estant tocant <em>totalment o parcialment</em> l'illa de l'alegria.</li>
+              </ul>
+              <table class="points-table">
+                <thead>
+                  <tr><th>Codi</th><th>Descripció</th><th>Unitat</th><th>Màx.</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>A</strong></td><td>Seguir un tram de la línia del camí de la felicitat</td><td>15</td><td><strong>30</strong></td></tr>
+                  <tr><td><strong>B</strong></td><td>Ball de celebració (360° en cada sentit, parcial o totalment dins)</td><td>5</td><td><strong>5</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Zona 2: El laberint del sentir -->
+          <article class="mission-card theme-green">
+            <div class="mission-header">
+              <div class="mission-codes">
+                <span class="code-badge">Missió C</span>
+              </div>
+              <span class="mission-max">Màx. 20 pts</span>
+            </div>
+            <div class="mission-media">
+              <img src="assets/missio-laberint.png" alt="Zona 2: El laberint del sentir" class="zoomable-img" data-caption="2. El laberint del sentir: classificació del cub de l'emoció per color" />
+            </div>
+            <div class="mission-content">
+              <h3>2. El laberint del sentir: reconeix les teves emocions</h3>
+              <p class="mission-value">Identificar i posar nom al que sentim abans de reaccionar de manera impulsiva.</p>
+              <ul class="mission-tasks">
+                <li><strong>Missió C:</strong> Col·locar <em>completament</em> i sense fer caure la pilota el cub de l'emoció a la zona de destí del mateix color (groc → groga, blau → blava, verd → verda, vermell → vermella).</li>
+              </ul>
+              <table class="points-table">
+                <thead>
+                  <tr><th>Codi</th><th>Descripció</th><th>Unitat</th><th>Màx.</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>C</strong></td><td>Cub de l'emoció col·locat <strong>totalment</strong> a la zona del mateix color</td><td>20</td><td><strong>20</strong></td></tr>
+                  <tr class="row-penalty"><td><strong>Pen.</strong></td><td>Si al final de la partida no hi ha la pilota sobre el cub</td><td>-5</td><td><strong>-5</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Zona 3: El volcà de la intensitat -->
+          <article class="mission-card theme-red">
+            <div class="mission-header">
+              <div class="mission-codes">
+                <span class="code-badge">Missió D</span>
+                <span class="code-badge">Missió E</span>
+              </div>
+              <span class="mission-max">Màx. 16 pts*</span>
+            </div>
+            <div class="mission-media">
+              <img src="assets/missio-volca.png" alt="Zona 3: El volcà de la intensitat" class="zoomable-img" data-caption="3. El volcà de la intensitat: la torre de la fúria" />
+            </div>
+            <div class="mission-content">
+              <h3>3. El volcà de la intensitat: gestiona la teva ràbia</h3>
+              <p class="mission-value">Canalitzar l'energia i aprendre a graduar la intensitat i els impulsos.</p>
+              <ul class="mission-tasks">
+                <li><strong>Missió D:</strong> Enderrocar la torre de la fúria (es considera enderrocada si <strong>4 o més cubs vermells toquen la lona</strong>).</li>
+                <li><strong>Missió E:</strong> Deixar els cubs vermells <em>parcialment</em> dins la zona delimitada i tocant la lona amb una de les seves dues bases més amples descansant completament sobre el tapet (sense quedar penjat, inclinat o inestable).</li>
+              </ul>
+              <div class="example-box">
+                <img src="assets/exemple-cubs-valids.png" alt="Exemple de cubs vermells vàlids i no vàlids" class="zoomable-img" data-caption="Exemple oficial: 2 cubs vàlids (base ampla sobre el tapet) i 2 cubs amb creu que no sumen" />
+                <small>Exemple oficial: els 2 cubs sense creu sumarien punts si estan parcialment dins la zona; els marcats amb creu no sumen.</small>
+              </div>
+              <table class="points-table">
+                <thead>
+                  <tr><th>Codi</th><th>Descripció</th><th>Unitat</th><th>Màx.</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>D</strong></td><td>Enderrocar la torre (4 o més cubs vermells toquen la lona)</td><td>10</td><td><strong>10</strong></td></tr>
+                  <tr><td><strong>E</strong></td><td>Cubs vermells vàlids <strong>parcialment</strong> dins la zona (*multiplicables a F)</td><td>1</td><td><strong>6</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Zona 4: El refugi de la calma -->
+          <article class="mission-card theme-purple">
+            <div class="mission-header">
+              <div class="mission-codes">
+                <span class="code-badge">Missió F</span>
+              </div>
+              <span class="mission-max">×1 a ×5 (Màx. 30 pts)</span>
+            </div>
+            <div class="mission-media">
+              <img src="assets/missio-volca.png" alt="Zona 4: El refugi de la calma i zones de benestar" class="zoomable-img" data-caption="4. El refugi de la calma: zones de benestar al voltant del volcà" />
+            </div>
+            <div class="mission-content">
+              <h3>4. El refugi de la calma: cerca estratègies</h3>
+              <p class="mission-value">Identificar i utilitzar recursos de suport personal i hàbits de tranquil·litat com a eines d'equilibri.</p>
+              <ul class="mission-tasks">
+                <li><strong>Missió F:</strong> Recollir els <strong>cubs grocs de benestar</strong> (família, amics, passions, diversió i relaxació) i col·locar-los <em>completament</em> dins la zona central del volcà per multiplicar els punts dels cubs vermells de la fúria (Missió E).</li>
+              </ul>
+              <table class="points-table">
+                <thead>
+                  <tr><th>Codi</th><th>Descripció</th><th>Multiplicador</th><th>Màx. E×F</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>F</strong></td><td>Cubs grocs de benestar <strong>completament</strong> dins la zona central (multiplica els punts de E)</td><td>×1 · ×2 · ×3 · ×4 · ×5</td><td><strong>30</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Zona 5: El pas del perill -->
+          <article class="mission-card theme-blue">
+            <div class="mission-header">
+              <div class="mission-codes">
+                <span class="code-badge">Missió G</span>
+              </div>
+              <span class="mission-max">Màx. 30 pts</span>
+            </div>
+            <div class="mission-media mission-media-wide">
+              <img src="assets/missio-perill.png" alt="Zona 5: El pas del perill" class="zoomable-img" data-caption="5. El pas del perill: pista rectilínia amb l'obstacle de la Por" />
+            </div>
+            <div class="mission-content">
+              <h3>5. El pas del perill: la por també és útil!</h3>
+              <p class="mission-value">Comprendre que la por és un mecanisme natural de protecció que ens ajuda a ser prudents.</p>
+              <ul class="mission-tasks">
+                <li><strong>Missió G:</strong> Avançar per la pista rectilínia, detectar l'obstacle de la Por i <strong>aturar-se completament sense fer caure la paret</strong>, amb una part del robot més enllà de la marca de referència més propera. Un cop aturat, romandre quiet mostrant una <strong>creu a la matriu LED</strong> del cervell Spike Prime durant almenys <strong>3 segons</strong>.</li>
+              </ul>
+              <table class="points-table">
+                <thead>
+                  <tr><th>Codi</th><th>Descripció</th><th>Unitat</th><th>Màx.</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>G</strong></td><td>Detectar l'obstacle, aturar-se sense tombar-lo més enllà de la marca i mostrar creu LED ≥ 3 s</td><td>30</td><td><strong>30</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Zona 6: Tornar a port segur -->
+          <article class="mission-card theme-teal">
+            <div class="mission-header">
+              <div class="mission-codes">
+                <span class="code-badge">Missió H</span>
+              </div>
+              <span class="mission-max">Màx. 5 pts</span>
+            </div>
+            <div class="mission-media mission-media-wide">
+              <img src="assets/taulell.png" alt="Zona 6: Retorn a les bases de sortida" class="zoomable-img" data-caption="6. Tornar a port segur: les dues bases de sortida del taulell" />
+            </div>
+            <div class="mission-content">
+              <h3>6. Tornar a port segur: pausa i recuperació</h3>
+              <p class="mission-value">Reconèixer el moment d'aturar-se, demanar suport o agafar aire valorant el descans com a part necessària del procés.</p>
+              <ul class="mission-tasks">
+                <li><strong>Missió H:</strong> Retornar amb èxit i acabar <em>completament</em> (<strong>cables inclosos</strong>) dins d'una de les dues bases de sortida abans que s'acabi el temps.</li>
+              </ul>
+              <table class="points-table">
+                <thead>
+                  <tr><th>Codi</th><th>Descripció</th><th>Unitat</th><th>Màx.</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>H</strong></td><td>El robot acaba <strong>completament (cables inclosos)</strong> dins d'una base abans del límit</td><td>5</td><td><strong>5</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+
+        <!-- Regles importants de puntuació -->
+        <div class="important-panel">
+          <div class="important-header">
+            <span class="important-badge">IMPORTANT</span>
+            <h3>Criteris d'arbitratge, definicions i aturades</h3>
+          </div>
+          <div class="important-grid">
+            <div class="important-card">
+              <h4>Temps límit (2 minuts)</h4>
+              <p>El temps màxim és de <strong>2 minuts</strong>. Un cop transcorregut aquest temps, la partida s'aturarà automàticament allà on estigui situat el robot.</p>
+            </div>
+            <div class="important-card">
+              <h4>Aturada del robot</h4>
+              <p>L'equip pot demanar aturar el robot avisant clarament l'àrbitre (l'única persona que el pot tocar):</p>
+              <ul>
+                <li><strong>Aturada definitiva:</strong> Fi de la partida i registre del temps oficial (<strong>sense penalització</strong>).</li>
+                <li><strong>Aturada per reprendre:</strong> Es retorna el robot a la base escollida per continuar jugant (<strong>-5 punts</strong>).</li>
+              </ul>
+            </div>
+            <div class="important-card">
+              <h4>«Estar parcialment» vs «Estar completament»</h4>
+              <ul>
+                <li><strong>Parcialment:</strong> Almenys una part del robot (com una roda) o dels cubs es troba dins o trepitja el límit de la zona assignada. S'aplica també al contacte amb la base per poder manipular-lo.</li>
+                <li><strong>Completament:</strong> Tota la projecció física (sense excepció de cap part, cables inclosos) queda dins de l'espai delimitat, incloent-hi la línia o perímetre negre.</li>
+              </ul>
+            </div>
+            <div class="important-card">
+              <h4>Moment de puntuació</h4>
+              <p>La majoria de missions es puntuen en finalitzar el temps o en aturar definitivament el robot. Les proves dinàmiques en directe (<strong>ball de l'alegria, frenada amb creu LED al pas del perill i enderrocament de la torre de la fúria</strong>) es verifiquen i anoten en el moment en què s'acompleixen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. CALCULADORA INTERACTIVA ==================== -->
+    <section id="panel-calculadora" class="tab-panel" role="tabpanel" aria-labelledby="tab-calculadora" hidden>
+      <div class="container section-block">
+        <div class="section-heading">
+          <span class="section-kicker">Eina interactiva per a equips i àrbitres</span>
+          <h2>Calculadora de Puntuació en Directe</h2>
+          <p>Marca les missions assolides i les penalitzacions per calcular la puntuació oficial d'una ronda (màxim 130 punts).</p>
+        </div>
+
+        <div class="calc-layout">
+          <!-- Columna de controls -->
+          <div class="calc-controls">
+            <!-- Missió A -->
+            <div class="calc-row theme-border-yellow">
+              <div class="calc-row-info">
+                <div class="calc-row-head">
+                  <span class="calc-code">A</span>
+                  <h4>L'illa de l'alegria · Camí de la felicitat</h4>
+                </div>
+                <p>Trams de la línia negra completats (15 pts per tram, màx. 2 trams).</p>
+              </div>
+              <div class="calc-row-input">
+                <div class="segmented" role="group" aria-label="Trams de la Missió A">
+                  <button type="button" class="seg-btn is-selected" data-mission="A" data-value="0">0 trams</button>
+                  <button type="button" class="seg-btn" data-mission="A" data-value="1">1 tram</button>
+                  <button type="button" class="seg-btn" data-mission="A" data-value="2">2 trams</button>
+                </div>
+                <span class="row-score" id="score-A">0 pts</span>
+              </div>
+            </div>
+
+            <!-- Missió B -->
+            <div class="calc-row theme-border-yellow">
+              <div class="calc-row-info">
+                <div class="calc-row-head">
+                  <span class="calc-code">B</span>
+                  <h4>L'illa de l'alegria · Ball de celebració</h4>
+                </div>
+                <p>2 voltes de 360° en els dos sentits, totalment o parcialment dins l'illa (+5 pts).</p>
+              </div>
+              <div class="calc-row-input">
+                <label class="switch">
+                  <input type="checkbox" id="input-B" />
+                  <span class="slider"></span>
+                  <span class="switch-label">Completat</span>
+                </label>
+                <span class="row-score" id="score-B">0 pts</span>
+              </div>
+            </div>
+
+            <!-- Missió C -->
+            <div class="calc-row theme-border-green">
+              <div class="calc-row-info">
+                <div class="calc-row-head">
+                  <span class="calc-code">C</span>
+                  <h4>El laberint del sentir · Cub de l'emoció</h4>
+                </div>
+                <p>Cub col·locat totalment a la zona del mateix color (+20 pts). Penalització de -5 pts si no hi ha la pilota a sobre al final.</p>
+              </div>
+              <div class="calc-row-input calc-row-stack">
+                <div class="inline-toggles">
+                  <label class="switch">
+                    <input type="checkbox" id="input-C" />
+                    <span class="slider"></span>
+                    <span class="switch-label">Cub al seu color (+20)</span>
+                  </label>
+                  <label class="switch switch-danger">
+                    <input type="checkbox" id="input-C-penalty" />
+                    <span class="slider"></span>
+                    <span class="switch-label">Pilota caiguda (-5)</span>
+                  </label>
+                </div>
+                <span class="row-score" id="score-C">0 pts</span>
+              </div>
+            </div>
+
+            <!-- Missió D -->
+            <div class="calc-row theme-border-red">
+              <div class="calc-row-info">
+                <div class="calc-row-head">
+                  <span class="calc-code">D</span>
+                  <h4>El volcà de la intensitat · Enderrocar la torre</h4>
+                </div>
+                <p>4 o més cubs vermells toquen la lona (+10 pts).</p>
+              </div>
+              <div class="calc-row-input">
+                <label class="switch">
+                  <input type="checkbox" id="input-D" />
+                  <span class="slider"></span>
+                  <span class="switch-label">Enderrocada</span>
+                </label>
+                <span class="row-score" id="score-D">0 pts</span>
+              </div>
+            </div>
+
+            <!-- Missions E + F combinades -->
+            <div class="calc-row calc-row-featured theme-border-purple">
+              <div class="calc-row-info">
+                <div class="calc-row-head">
+                  <span class="calc-code">E</span>
+                  <span class="calc-code">F</span>
+                  <h4>Cubs de la fúria (E) × Multiplicador de benestar (F)</h4>
+                </div>
+                <p>Cada cub vermell vàlid parcialment dins la zona (0–6) val 1 punt i es multiplica pel nombre de cubs grocs de benestar completament dins la zona central (×1 a ×5, màx. 30 pts).</p>
+              </div>
+
+              <div class="ef-grid">
+                <div class="stepper-box">
+                  <span class="stepper-title">Cubs vermells vàlids (E)</span>
+                  <div class="stepper">
+                    <button type="button" class="step-btn" data-step="E" data-delta="-1" aria-label="Restar cub vermell">−</button>
+                    <strong id="val-E">0</strong>
+                    <button type="button" class="step-btn" data-step="E" data-delta="1" aria-label="Sumar cub vermell">+</button>
+                  </div>
+                  <small>Màx. 6 cubs (1 pt/cub)</small>
+                </div>
+
+                <div class="ef-times" aria-hidden="true">×</div>
+
+                <div class="stepper-box">
+                  <span class="stepper-title">Cubs grocs benestar (F)</span>
+                  <div class="stepper">
+                    <button type="button" class="step-btn" data-step="F" data-delta="-1" aria-label="Restar cub groc">−</button>
+                    <strong id="val-F">0</strong>
+                    <button type="button" class="step-btn" data-step="F" data-delta="1" aria-label="Sumar cub groc">+</button>
+                  </div>
+                  <small id="mult-F-label">Sense multiplicador (×1)</small>
+                </div>
+
+                <div class="ef-result">
+                  <span class="ef-formula" id="formula-EF">0 × 1</span>
+                  <span class="row-score" id="score-EF">0 pts</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Missió G -->
+            <div class="calc-row theme-border-blue">
+              <div class="calc-row-info">
+                <div class="calc-row-head">
+                  <span class="calc-code">G</span>
+                  <h4>El pas del perill · Obstacle de la Por</h4>
+                </div>
+                <p>Aturada sense tombar la paret, més enllà de la marca més propera, i creu LED ≥ 3 s (+30 pts).</p>
+              </div>
+              <div class="calc-row-input">
+                <label class="switch">
+                  <input type="checkbox" id="input-G" />
+                  <span class="slider"></span>
+                  <span class="switch-label">Completat</span>
+                </label>
+                <span class="row-score" id="score-G">0 pts</span>
+              </div>
+            </div>
+
+            <!-- Missió H -->
+            <div class="calc-row theme-border-teal">
+              <div class="calc-row-info">
+                <div class="calc-row-head">
+                  <span class="calc-code">H</span>
+                  <h4>Tornar a port segur · Retorn a base</h4>
+                </div>
+                <p>El robot acaba completament (cables inclosos) dins d'una base abans del límit (+5 pts).</p>
+              </div>
+              <div class="calc-row-input">
+                <label class="switch">
+                  <input type="checkbox" id="input-H" />
+                  <span class="slider"></span>
+                  <span class="switch-label">Dins la base</span>
+                </label>
+                <span class="row-score" id="score-H">0 pts</span>
+              </div>
+            </div>
+
+            <!-- Penalització aturades -->
+            <div class="calc-row calc-row-penalty">
+              <div class="calc-row-info">
+                <div class="calc-row-head">
+                  <span class="calc-code code-danger">!</span>
+                  <h4>Aturades per reprendre la partida</h4>
+                </div>
+                <p>Cada vegada que l'àrbitre atura el robot i el retorna a base per continuar jugant (-5 pts per aturada).</p>
+              </div>
+              <div class="calc-row-input">
+                <div class="stepper stepper-sm">
+                  <button type="button" class="step-btn" data-step="stops" data-delta="-1" aria-label="Restar aturada">−</button>
+                  <strong id="val-stops">0</strong>
+                  <button type="button" class="step-btn" data-step="stops" data-delta="1" aria-label="Sumar aturada">+</button>
+                </div>
+                <span class="row-score score-negative" id="score-stops">0 pts</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna resum enganxosa -->
+          <aside class="calc-summary">
+            <div class="summary-card">
+              <span class="summary-kicker">Puntuació total</span>
+              <div class="summary-total">
+                <span id="total-score">0</span>
+                <small>/ 130 pts</small>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-fill" id="score-progress" style="width: 0%"></div>
+              </div>
+
+              <ul class="breakdown-list" id="breakdown-list">
+                <li><span>Missions positives</span><strong id="sum-positive">0 pts</strong></li>
+                <li class="text-danger"><span>Penalitzacions</span><strong id="sum-penalties">0 pts</strong></li>
+              </ul>
+
+              <div class="summary-actions">
+                <button type="button" class="btn btn-primary btn-full" id="copy-summary-btn">Copiar resum de puntuació</button>
+                <button type="button" class="btn btn-outline btn-full" id="reset-calc-btn">Reiniciar calculadora</button>
+              </div>
+              <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+            </div>
+
+            <!-- Cronòmetre de pràctica de 2 minuts -->
+            <div class="timer-card">
+              <div class="timer-head">
+                <span class="summary-kicker">Cronòmetre de ronda</span>
+                <span class="timer-limit">Límit: 2:00</span>
+              </div>
+              <div class="timer-display" id="timer-display">02:00</div>
+              <div class="timer-buttons">
+                <button type="button" class="btn-chip btn-chip-primary" id="timer-start">Inicia</button>
+                <button type="button" class="btn-chip" id="timer-pause">Pausa</button>
+                <button type="button" class="btn-chip" id="timer-reset">Reinicia</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Andbòtic Challenge 2027 · e-mocions</strong> — 24 d'abril de 2027</p>
+      <p>Ministeri de Relacions Institucionals, Educació i Universitats · Àrea de Desenvolupament Tecnològic Educatiu · Principat d'Andorra</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox per ampliar imatges -->
+  <div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog" aria-label="Imatge ampliada">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tancar imatge">×</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
